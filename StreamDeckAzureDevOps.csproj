@@ -27,10 +27,10 @@
 	<!--Dependencies-->
 	<ItemGroup>
 		<PackageReference Include="Microsoft.Extensions.Hosting" Version="8.0.0" />
-		<PackageReference Include="Microsoft.TeamFoundationServer.Client" Version="19.225.1" />
-		<PackageReference Include="Microsoft.TeamFoundationServer.ExtendedClient" Version="19.225.1" />
-		<PackageReference Include="Microsoft.VisualStudio.Services.Client" Version="19.225.1" />
-		<PackageReference Include="Microsoft.VisualStudio.Services.Release.Client" Version="19.225.1" />
+		<PackageReference Include="Microsoft.TeamFoundationServer.Client" Version="20.256.2" />
+		<PackageReference Include="Microsoft.TeamFoundationServer.ExtendedClient" Version="20.256.2" />
+		<PackageReference Include="Microsoft.VisualStudio.Services.Client" Version="20.256.2" />
+		<PackageReference Include="Microsoft.VisualStudio.Services.Release.Client" Version="20.256.2" />
 		<PackageReference Include="StreamDeckLib" Version="0.*" />
 		<PackageReference Include="StreamDeckLib.Config" Version="0.*" />
 		<PackageReference Include="Microsoft.Extensions.Configuration" Version="8.0.0" />
